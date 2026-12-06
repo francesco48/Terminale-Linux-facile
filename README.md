@@ -13,7 +13,7 @@ Per cercare di facilitare l'utilizzo del terminale
 
 Come si installa il progetto:
 
-⚫PER TERMUX:
+🤖🟢⚫ Per Termux(Android):
 scarica il file elenco e mettilo nella cartella Download del telefono
 
 Poi installa Termux da qui:
